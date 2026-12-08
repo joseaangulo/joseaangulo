@@ -21,17 +21,20 @@ Here, I share my side projects and projects I have used in production. Feel free
   - [Printer Cleanup Utility with Powershell](https://github.com/joseaangulo/Production-Enterprise-IT-Scripts/tree/main/Scripts/ExpiredPasswordScript)
 
 <h2>👨‍💻 Network Administration Projects:</h2>
+
 - <b>Powershell</b>
   - [Daily Server Availability Monitoring](https://github.com/joseaangulo/Production-Enterprise-IT-Scripts/tree/main/Scripts/ServerScripts/ServerPingScript)
 - <b>Packet Tracer</b>
   - [Daily Server Availability Monitoring](https://github.com/joseaangulo/Production-Enterprise-IT-Scripts/tree/main/Scripts/ServerScripts/ServerPingScript)
 
 <h2>Mathematics Academic Portfolio</h2>
-- <b>Geometry Theory(https://github.com/joseaangulo/undergraduate-assignments-projects/tree/main/Geometry-Theory)</b>
 
-<h2> 🤳 Connect with me:</h2>
+- <b>[Geometry Theory](https://github.com/joseaangulo/undergraduate-assignments-projects/tree/main/Geometry-Theory)</b>
+
+<h2>Connect with me:</h2>
 
 [<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+
 [linkedin]: https://linkedin.com/in/jose-a-angulo
 
 ---
