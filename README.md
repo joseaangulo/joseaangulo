@@ -6,7 +6,7 @@ I'm a Netowrk & Systems Engineer with experience supporting enterprise network i
 
 Here, I share my side projects and projects I have used in production. Feel free to explore, learn, or adapt these tools for your own environments.
 
-<h2>👨‍💻 Systems Administartion Projects:</h2>
+<h2> Systems Administartion Projects:</h2>
 
 - <b>Systems Management</b>
   - [Bulk Reset H Drive Folder Permissions](https://github.com/joseaangulo/Production-Enterprise-IT-Scripts/tree/main/Scripts/ServerScripts/ServerFolderPermissionsCleanUp/FolderPerms)
@@ -20,7 +20,7 @@ Here, I share my side projects and projects I have used in production. Feel free
   - [Endpoint Trust Relationship Fix)](https://github.com/joseaangulo/Production-Enterprise-IT-Scripts/tree/main/Scripts/ExpiredPasswordScript)
   - [Printer Cleanup Utility with Powershell](https://github.com/joseaangulo/Production-Enterprise-IT-Scripts/tree/main/Scripts/ExpiredPasswordScript)
 
-<h2>👨‍💻 Network Administration Projects:</h2>
+<h2> Network Administration Projects:</h2>
 
 - <b>Powershell</b>
   - [Daily Server Availability Monitoring](https://github.com/joseaangulo/Production-Enterprise-IT-Scripts/tree/main/Scripts/ServerScripts/ServerPingScript)
